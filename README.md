@@ -4,9 +4,11 @@
 
 ### AI · Cloud · DevOps Engineer
 
-I build cloud infrastructure, automate software delivery, and work on practical
-AI-powered applications.
+I build cloud infrastructure, automate software delivery, and engineer
+AI-powered applications—from LLM integrations to agentic workflows.
 
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)](https://docs.langchain.com/oss/python/langgraph/overview)
 [![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)](https://aws.amazon.com/)
 [![Microsoft Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://azure.microsoft.com/)
 [![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://kubernetes.io/)
@@ -17,7 +19,9 @@ AI-powered applications.
 
 ## What I work on
 
-- **AI engineering** — building and integrating useful AI-powered experiences.
+- **AI & agentic systems** — Python, LangGraph, stateful agent graphs, orchestration, tool calling, and human-in-the-loop workflows.
+- **LLM application patterns** — retrieval-augmented generation (RAG), embeddings, vector search, prompt/context engineering, and structured outputs.
+- **AI quality & operations** — evaluation, tracing, guardrails, and balancing latency, cost, and reliability.
 - **Cloud platforms** — designing and operating workloads across AWS and Azure.
 - **Infrastructure as code** — provisioning repeatable infrastructure with Terraform and Pulumi.
 - **DevOps & reliability** — Kubernetes, containers, CI/CD, monitoring, and automation.
