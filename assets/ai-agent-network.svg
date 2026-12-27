@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title description">
+  <title id="title">Agentic AI workflow</title>
+  <desc id="description">A glowing LangGraph agent connects prompts, memory, tools, and human review in a continuous workflow.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101a31"/>
+      <stop offset=".55" stop-color="#111d35"/>
+      <stop offset="1" stop-color="#102a3b"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#68e3ff"/>
+      <stop offset="1" stop-color="#65a7ff"/>
+    </linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9a8cff"/>
+      <stop offset="1" stop-color="#69d9ff"/>
+    </linearGradient>
+    <radialGradient id="core">
+      <stop offset="0" stop-color="#50d9ef" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#4f8cff" stop-opacity=".08"/>
+    </radialGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#a8cbff" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+    <path id="prompt-route" d="M530 124 C494 105 460 82 424 82"/>
+    <path id="memory-route" d="M530 176 C494 195 460 218 424 218"/>
+    <path id="tool-route" d="M570 124 C606 105 640 82 676 82"/>
+    <path id="review-route" d="M570 176 C606 195 640 218 676 218"/>
+  </defs>
+
+  <rect width="1000" height="300" rx="24" fill="url(#background)"/>
+  <rect width="1000" height="300" rx="24" fill="url(#grid)"/>
+  <circle cx="580" cy="150" r="190" fill="#3abfe5" opacity=".045"/>
+
+  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+    <text x="54" y="87" fill="#f4f8ff" font-size="31" font-weight="750" letter-spacing="1.4">AGENTIC AI</text>
+    <text x="56" y="118" fill="#a9bddb" font-size="15" letter-spacing=".25">From reasoning to real-world action.</text>
+
+    <g transform="translate(56 153)">
+      <rect width="94" height="30" rx="15" fill="#182b49" stroke="#4c9fdd" stroke-opacity=".6"/>
+      <text x="47" y="20" text-anchor="middle" fill="#c5eaff" font-size="11" font-weight="650" letter-spacing="1">PYTHON</text>
+      <rect x="104" width="116" height="30" rx="15" fill="#182b49" stroke="#7f81e9" stroke-opacity=".7"/>
+      <text x="162" y="20" text-anchor="middle" fill="#d6d2ff" font-size="11" font-weight="650" letter-spacing="1">LANGGRAPH</text>
+      <rect x="230" width="72" height="30" rx="15" fill="#182b49" stroke="#55d3cc" stroke-opacity=".6"/>
+      <text x="266" y="20" text-anchor="middle" fill="#aef4e7" font-size="11" font-weight="650" letter-spacing="1">RAG</text>
+    </g>
+
+    <text x="56" y="224" fill="#8299bb" font-size="11" font-weight="600" letter-spacing="1.8">PLAN  ·  ACT  ·  REFLECT</text>
+  </g>
+
+  <g fill="none" stroke="url(#violet)" stroke-opacity=".48" stroke-width="1.5">
+    <use href="#prompt-route"/>
+    <use href="#memory-route"/>
+    <use href="#tool-route"/>
+    <use href="#review-route"/>
+  </g>
+
+  <g fill="#76e2ff" filter="url(#glow)">
+    <circle r="3.2">
+      <animateMotion dur="3.6s" repeatCount="indefinite"><mpath href="#prompt-route"/></animateMotion>
+    </circle>
+    <circle r="3.2">
+      <animateMotion dur="4.1s" begin="-1.2s" repeatCount="indefinite"><mpath href="#memory-route"/></animateMotion>
+    </circle>
+    <circle r="3.2">
+      <animateMotion dur="3.9s" begin="-2s" repeatCount="indefinite"><mpath href="#tool-route"/></animateMotion>
+    </circle>
+    <circle r="3.2">
+      <animateMotion dur="4.4s" begin="-2.7s" repeatCount="indefinite"><mpath href="#review-route"/></animateMotion>
+    </circle>
+  </g>
+
+  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10" font-weight="650" letter-spacing="1.1">
+    <g>
+      <rect x="338" y="61" width="86" height="42" rx="13" fill="#152640" stroke="#5275a4" stroke-opacity=".85"/>
+      <circle cx="353" cy="82" r="4" fill="#75dfff"/>
+      <text x="363" y="86" fill="#d5e6ff">PROMPT</text>
+    </g>
+    <g>
+      <rect x="338" y="197" width="86" height="42" rx="13" fill="#152640" stroke="#5275a4" stroke-opacity=".85"/>
+      <circle cx="353" cy="218" r="4" fill="#a59aff"/>
+      <text x="363" y="222" fill="#d5e6ff">MEMORY</text>
+    </g>
+    <g>
+      <rect x="676" y="61" width="82" height="42" rx="13" fill="#152640" stroke="#5275a4" stroke-opacity=".85"/>
+      <circle cx="691" cy="82" r="4" fill="#70e7cb"/>
+      <text x="701" y="86" fill="#d5e6ff">TOOLS</text>
+    </g>
+    <g>
+      <rect x="676" y="197" width="108" height="42" rx="13" fill="#152640" stroke="#5275a4" stroke-opacity=".85"/>
+      <circle cx="691" cy="218" r="4" fill="#ffc878"/>
+      <text x="701" y="222" fill="#d5e6ff">HUMAN REVIEW</text>
+    </g>
+  </g>
+
+  <g>
+    <circle cx="550" cy="150" r="56" fill="url(#core)"/>
+    <circle cx="550" cy="150" r="49" fill="none" stroke="#62d9ff" stroke-opacity=".2">
+      <animate attributeName="r" values="45;55;45" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values=".38;.08;.38" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <ellipse cx="550" cy="150" rx="41" ry="17" fill="none" stroke="#76dfff" stroke-opacity=".65" stroke-dasharray="3 8" transform="rotate(-35 550 150)">
+      <animateTransform attributeName="transform" type="rotate" from="0 550 150" to="360 550 150" dur="22s" repeatCount="indefinite"/>
+    </ellipse>
+    <circle cx="550" cy="150" r="33" fill="#142d49" stroke="url(#cyan)" stroke-width="1.6" filter="url(#glow)"/>
+    <circle cx="550" cy="150" r="22" fill="url(#core)"/>
+    <g fill="#a4edff">
+      <circle cx="550" cy="138" r="3.2"/>
+      <circle cx="539" cy="151" r="3.2"/>
+      <circle cx="561" cy="151" r="3.2"/>
+      <circle cx="550" cy="163" r="3.2"/>
+    </g>
+    <g stroke="#9deaff" stroke-opacity=".8" stroke-width="1.3">
+      <path d="M550 141v19M542 151h16M542 143l16 16M558 143l-16 16"/>
+    </g>
+  </g>
+
+  <g fill="#7a9abf" opacity=".7">
+    <circle cx="844" cy="66" r="1.5"/>
+    <circle cx="872" cy="104" r="1"/>
+    <circle cx="827" cy="253" r="1.5"/>
+    <circle cx="908" cy="181" r="1"/>
+    <circle cx="916" cy="75" r="1.2"/>
+  </g>
+</svg>
