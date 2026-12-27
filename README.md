@@ -4,6 +4,8 @@
 
 ### AI · Cloud · DevOps Engineer
 
+[![AI, cloud, and DevOps engineering](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1100&color=58A6FF&center=true&vCenter=true&width=720&lines=Engineering+AI-powered+applications;Building+agentic+workflows+with+Python+%26+LangGraph;Automating+cloud+infrastructure+and+delivery)](https://git.io/typing-svg)
+
 I build cloud infrastructure, automate software delivery, and engineer
 AI-powered applications—from LLM integrations to agentic workflows.
 
